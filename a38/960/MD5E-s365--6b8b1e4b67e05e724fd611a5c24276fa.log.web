@@ -1,0 +1,4 @@
+1775678683s 1 https://dandiarchive.s3.amazonaws.com/zarr/5634113c-8845-466b-b1c9-37dd0916b27a/processing/VISp_1/image_segmentation/roi_table/image_mask/.zarray?versionId=QKjbFE7yyI3jfQILPtu4Vs8G4cd3qYtp
+1775678683s 1 https://api.dandiarchive.org/api/zarr/5634113c-8845-466b-b1c9-37dd0916b27a/files?prefix=processing%2FVISp_1%2Fimage_segmentation%2Froi_table%2Fimage_mask%2F.zarray&download=true
+1775678693s 1 https://dandiarchive.s3.amazonaws.com/zarr/5634113c-8845-466b-b1c9-37dd0916b27a/processing/VISp_4/image_segmentation/roi_table/image_mask/.zarray?versionId=9u061.WM696EwtfjGVwp35uSntweogQI
+1775678693s 1 https://api.dandiarchive.org/api/zarr/5634113c-8845-466b-b1c9-37dd0916b27a/files?prefix=processing%2FVISp_4%2Fimage_segmentation%2Froi_table%2Fimage_mask%2F.zarray&download=true
